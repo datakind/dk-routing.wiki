@@ -2,7 +2,7 @@ If you're using one of our pre-defined profiles such as avoidsteep3wheeler, we e
 
 Some relevant resources:
 
-How to edit the OSM data: https://wiki.openstreetmap.org/wiki/ID_editor_walkthrough  
+How to edit the OSM data: https://www.openstreetmap.org/ then click Edit in upper left corner, there is walkthrough provided.
 
 How to add roads: https://youtu.be/ZBLwb2nisJQ?si=8-Pu9jx-pgUw9hfM
 
