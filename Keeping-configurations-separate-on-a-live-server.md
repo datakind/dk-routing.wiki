@@ -1,0 +1,1 @@
+The GUI implicitly uses a session id, and anyone wanting to keep configs and solutions separate on their own server can use meaningful names, e.g.  curl http://localhost:5001/get_solution?session_id=mondayroute
