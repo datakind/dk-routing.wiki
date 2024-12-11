@@ -1,0 +1,3 @@
+In the GUI, while selecting an area where the locations to be visited are found, it's best to use the rectangle selection tool and a button should appear that allows you to download the area. There will be a warning if the area is too large (which would take a long time to process). It may take a few minutes.
+
+If you're editing OSM at the same time, you'll want to redownload the area once your changes are done (the OSM data source is updated every minute with the user edits). 
