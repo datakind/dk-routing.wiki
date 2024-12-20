@@ -8,4 +8,4 @@ To develop the backend, it's therefore recommended to look into tooling related 
 
 Output files are plentiful and it's probably best to browse through them to get a sense of what gets generated, the software creates a time-stamped directory for every calculation request (WORKING_DATA_DIR may be the current parent directory for all output files).
 
-Comparatively, the frontend is easier to develop as the whole logic lives in one file and it only interacts with the backend via the API. 
+Comparatively, the frontend is easier to develop as the whole logic lives in one file and it only interacts with the backend via the API. Running "make develop" or "docker compose up" will allow you to edit dashboard.py locally and see the changes reflected in the dashboard running through Docker.
