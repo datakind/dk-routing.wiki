@@ -9,7 +9,7 @@ Meanwhile, the easiest way to try out the tool is (assuming you have docker inst
 `https://github.com/datakind/dk-routing.git`
 3. Navigate to the directory with the compose.yml file
 `cd dk-routing/dkroutingtool`
-4. Execute the command 'docker compose up'
+4. Execute the command `docker compose up`
 
 Installing make would allow you to also use the Makefile commands.
 
