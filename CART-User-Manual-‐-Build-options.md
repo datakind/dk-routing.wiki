@@ -1,6 +1,6 @@
 ## Build options
 
-### Build options for the tool are all recorded in the build\_parameters.yml file. We will first provide instructions on how to edit that file and then explain it in more detail. 
+Build options for the tool are all recorded in the build\_parameters.yml file. We will first provide instructions on how to edit that file and then explain it in more detail. 
 
 ### **Editing the Build Parameters File**
 
