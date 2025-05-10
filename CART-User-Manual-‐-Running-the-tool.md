@@ -1,4 +1,8 @@
-## Running the optimization tool
+## Using the GUI
+
+Instructions forthcoming, but the GUI has many hints and advice
+
+## Running the optimization tool without the GUI
 
 1. Prepare your config file \- determine what zones you want to optimize and what options you want to enable (see above for more details).  
 2. Prepare and Upload your data files:  
