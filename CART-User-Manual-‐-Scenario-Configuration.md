@@ -40,7 +40,7 @@ zone\_configs:
     * Required Field: YES if not using unload, NO if using unload.   
     * Description:  Defines the vehicle set-up. The parameter has two parameters. The first parameter, a string encapsulated with quotes, defines the vehicle profile for the solver. Currently, this setting must be either “3wheeler” or “wheelbarrow”. The second parameter is the capacity (i.e. number of containers the vehicle can carry) and should be an integer.  
     * Allowed Values: Lists with 2 arguments a string vehicle, and an integer capacity value.   
-      * Example: \[\["3wheeler", 81\]\] OR \[\["wheelbarrow", 12\]\]  
+      * Example: `[["3wheeler", 81]]` or `[["wheelbarrow", 12]]`  
   * **enable\_unload**  
     * Required Field: YES  
     * Description: Determines whether to allow vehicles to unload or not. The tool either assumes each trip is a round trip from the Start\_Point and End\_Point (above) OR it allows for vehicles to unload containers between specific vehicle start and end points (set in the unload\_vehicles argument below.  Unload is good for areas where one or two vehicles can do the whole area but may not be able to do it in a single trip.  
@@ -49,18 +49,19 @@ zone\_configs:
     * Required Field: No, unless **enable\_unload=true**  
     * Description: If you have enable\_unload=true, then you need to provide the model with information on the number of vehicles available. When enable\_unload=false, we do not have to provide the number of vehicles available because the tool determines how many vehicles are needed to visit all customers within 8 hours, or whatever values is used in hours\_allowed. When using the unload option we must provide a list of vehicles to let the model know how many vehicles can be used. **Please note that if you do not provide enough vehicles for the model to visit all customers in the hours allowed the model may fail to find a solution.**   
     * Allowed Values: List of lists \- where the inner list contains information about each vehicle available   
-      * Example:  
-        *   *"unload\_vehicles"*: \[  
-        *     \["3wheeler", 81, "waste\_basket", "waste\_basket"\],  
-        *     \["3wheeler", 81, "waste\_basket", "waste\_basket"\],  
-        *    \],  
-        * Above we have 2 vehicles available for unloading. The first element in the list determines the type of vehicle, the second provides the capacity of that vehicle, the third is the vehicle's start point and the last element is the vehicle's end point.   
+      * Example where we have 2 vehicles available for unloading. The first element in the list determines the type of vehicle, the second provides the capacity of that vehicle, the third is the vehicle's start point and the last element is the vehicle's end point: 
+```json  
+"unload_vehicles": [
+    ["3wheeler", 81, "waste_basket", "waste_basket"],
+    ["3wheeler", 81, "waste_basket", "waste_basket"],
+]
+```   
   * **custom\_unload\_points**  
     * Required Field: Yes, if enable\_unload is true | No, if enable\_unload is false  
     * Description: When enable\_unload is true then vehicles can automatically unload containers at either the start or end point, but we wanted to allow for a custom unload location such as a truck parked on the side of a major road. **Custom\_unload\_points** allows the vehicle to use a specific unload point that is not its start or end point. To use this feature you must add an unload point to the **extra\_points.csv** file and follow the format used in that file. Then you can add this custom unload point to this zone configuration by adding its **name** in the list. If you have multiple custom unload points you can add multiple and just separate them by a comma.   
     * Allowed Values: List of names  
       * Example:  
-        *   *"custom\_unload\_points"*: \["EAST\_UNLOAD"\]  
+        *   `custom_unload_points": ["EAST_UNLOAD"]`  
         * Where in the extra\_points.csv file you have an entry like below: (add screenshot from GitHub file)  
   * **use\_time\_windows:**  
     * Required Field: NO  
@@ -114,39 +115,40 @@ global\_solver\_options:
     * Description: This parameter allows you to run the model very quickly to test config settings. This should be used to ensure that the expected result or change occurs with the model, but if it is set to true it will not generate an optimized result.  This option was used extensively in tool development when making changes to the code base. On a day by day level you may never need to set this to true.   
     * Allowed Values: Boolean: true, **false**   
       * Most common value will be **false**
-
-{*"zone\_configs"*: \[  
- {*"optimized\_region"*: \["East"\],  
-  *"Start\_Point"*: \["waste\_basket"\],  
-  *"End\_Point"*: \["waste\_basket"\],  
-  *"load\_time"*: 2.5,  
-  *"trips\_vehicle\_profile"*: \[\["3wheeler", 81\]\],  
-  *"enable\_unload"*: false,  
-  *"unload\_vehicles"*: \[\["3wheeler", 81, "waste\_basket", "waste\_basket"\]\],  
-  *"custom\_unload\_points"*: \[\],  
-  *"hours\_allowed"*: 7,  
-  *"solver\_options"*: {  
-   *"span\_cost\_coefficient"*: 0,  
-   *"soft\_upper\_bound\_value"*: 45,  
-   *"soft\_upper\_bound\_penalty"*: 0  
+```json
+{"zone_configs": [  
+ {"optimized_region": ["East"],  
+  "Start_Point": ["waste_basket"],  
+  "End_Point": ["waste_basket"],  
+  "load_time": 2.5,  
+  "trips_vehicle_profile": [["3wheeler", 81]],  
+  "enable_unload": false,  
+  "unload_vehicles": [["3wheeler", 81, "waste_basket", "waste_basket"]],  
+  "custom_unload_points": [],  
+  "hours_allowed": 7,  
+  "solver_options": {  
+   "span_cost_coefficient": 0,  
+   "soft_upper_bound_value": 45,  
+   "soft_upper_bound_penalty": 0  
   },
 
 },  
- {*"optimized\_region"*: \["West"\],  
-  *"Start\_Point"*: \["waste\_basket"\],  
-  *"End\_Point"*: \["waste\_basket"\],  
-  *"load\_time"*: 2.5,  
-  *"trips\_vehicle\_profile"*: \[\["3wheeler", 81\]\],  
-  *"enable\_unload"*: true,  
-  *"unload\_vehicles"*: \[  
-      \["3wheeler", 50, "waste\_basket", "waste\_basket"\],  
-      \["3wheeler", 50, "waste\_basket", "waste\_basket"\]  
-  \],  
-  *"custom\_unload\_points"*: \[\]  
+ {"optimized_region": ["West"],  
+  "Start_Point": ["waste_basket"],  
+  "End_Point": ["waste_basket"],  
+  "load_time": 2.5,  
+  "trips_vehicle_profile": [["3wheeler", 81]],  
+  "enable_unload": true,  
+  "unload_vehicles": [  
+      ["3wheeler", 50, "waste_basket", "waste_basket"],  
+      ["3wheeler", 50, "waste_basket", "waste_basket"]  
+  ],  
+  "custom_unload_points": []  
 }  
-\],  
-*"node\_loader\_options"*: {*"num\_containers\_default"*: 2},  
-*"global\_solver\_options"*: {  
-    *"max\_solver\_time\_min"*: 2,  
-    *"fast\_run"*: true}  
+],  
+"node_loader_options": {"num_containers_default": 2},  
+"global_solver_options": {  
+    "max_solver_time_min": 2,  
+    "fast_run": true}  
    }
+```
