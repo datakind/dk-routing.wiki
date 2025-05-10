@@ -1,8 +1,6 @@
 Welcome to the CART wiki!
 
-We will slowly migrate the documentation hosted on Google Docs toward this wiki. Thanks for your patience.
-
-Meanwhile, the easiest way to try out the tool is (assuming you have docker installed):
+The easiest way to try out the tool is (assuming you have docker installed):
 1. Download the package
 `docker pull ghcr.io/datakind/dk-routing:main`
 2. Clone the repo
@@ -10,6 +8,7 @@ Meanwhile, the easiest way to try out the tool is (assuming you have docker inst
 3. Navigate to the directory with the compose.yml file
 `cd dk-routing/dkroutingtool`
 4. Execute the command `docker compose up`
+5. Go to localhost:8501 in your browser to use the GUI
 
 Installing make would allow you to also use the Makefile commands.
 
