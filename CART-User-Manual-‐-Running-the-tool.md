@@ -1,6 +1,28 @@
 ## Using the GUI
 
-Instructions forthcoming, but the GUI has many hints and advice
+1. If you'd like to go back to your session later (in case of interruption, closing the browser tab, etc.), enter a name here and press Enter
+![image](https://github.com/user-attachments/assets/c2c0b973-8002-434c-9553-d5da8764df22)
+2. Upload the required files here:
+![image](https://github.com/user-attachments/assets/7b3670b4-b198-4039-a71f-17f41adeeb3a)
+3. Warnings will appear, so pay attention to any red boxes and examine your files in case there are errors:
+![image](https://github.com/user-attachments/assets/dd4713d7-2808-479f-ab33-558e099a1582)
+4. The tool indicates whether the map data fits the locations in your files (as shown in the image below with the checkmark), which indicates you can go to step 5, or if it needs to be downloaded, in which case you click the button:
+![image](https://github.com/user-attachments/assets/37f4abab-9b29-4dee-84a0-006fa11e994b)
+5. Click the button below, at which point the tool will take some time before the web page is updated with results:
+![image](https://github.com/user-attachments/assets/34404e07-5d3b-4f7e-920c-2fbea99898e7)
+6. Results will be seen in the web page and can be downloaded:
+
+
+### Updating the routes
+
+If you notice the solution could be improved with some manual adjustments (e.g. reordering some stops or moving some stops from one route to another), you can use this section:
+
+
+
+### Retrieving a session
+Enter the session name you used before and click this:
+![image](https://github.com/user-attachments/assets/bec099a7-0a0f-49c3-9f22-1ad238068516)
+
 
 ## Running the optimization tool without the GUI
 
