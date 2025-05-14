@@ -17,8 +17,10 @@
 
 If you notice the solution could be improved with some manual adjustments (e.g. reordering some stops or moving some stops from one route to another), you can use this section, which allows you to make changes via the map. Once you're done, click the button to submit your adjustments and calculate a final solution to get new solution files matching your adjustments.
 ![image](https://github.com/user-attachments/assets/e444eb2c-fb81-4782-a6a3-67d558d89f70)
-
+***
 Warning: This is tested when enable_unload is set to false and only when one entry in zone_configs is used. If multiple entries within zone_configs are found in config.json, only the first one will be displayed in the adjustment section.
+***
+
 
 #### Reordering locations
 
@@ -104,3 +106,4 @@ Enter the session name you used before and click this:
    1. Download the manual routes edits.xlsx file from the scenario folder (\<scenario name\>-manual-input)  make your edits and reupload the file overwriting the original.  
    2. Run: sh run\_application.sh \--input \<scenario-name\> \--manual   
    3. The output will be in the output folder with “-manual” appended to the end of the timestamp and the scenario name. 
+***
