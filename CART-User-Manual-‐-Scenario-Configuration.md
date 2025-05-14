@@ -115,6 +115,15 @@ global\_solver\_options:
     * Description: This parameter allows you to run the model very quickly to test config settings. This should be used to ensure that the expected result or change occurs with the model, but if it is set to true it will not generate an optimized result.  This option was used extensively in tool development when making changes to the code base. On a day by day level you may never need to set this to true.   
     * Allowed Values: Boolean: true, **false**   
       * Most common value will be **false**
+  * **presolved**
+    * Required Field: NO
+    * Description: Enables approximations to split the locations across vehicles ahead of time, speeding up optimization.
+    * Allowed Values: Boolean: true, **false**
+  * **presolved\_from\_past**
+    * Required Field: NO
+    * Description: Requires user input to include, along the four required files, a xlsx file of a previous solution titled manual\_routes\_edits.xlsx. This will allocate the locations according to that solution. Requires the presolved field to be set to true.
+    * Allowed Values: Boolean: true, **false**
+ 
 ```json
 {"zone_configs": [  
  {"optimized_region": ["East"],  
