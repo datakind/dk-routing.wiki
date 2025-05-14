@@ -121,7 +121,7 @@ global\_solver\_options:
     * Allowed Values: Boolean: true, **false**
   * **presolved\_from\_past**
     * Required Field: NO
-    * Description: Requires user input to include, along the four required files, a xlsx file of a previous solution titled manual\_routes\_edits.xlsx. This will allocate the locations according to that solution. Requires the presolved field to be set to true.
+    * Description: Requires users to include in the input data an additional file along the four mandatory files: manual\_routes\_edits.xlsx. That file can be found in a previous solution. If you'd like the routes to be as similar as possible from one day to another, this will help stabilize routing decisions. This will also try to preserve your manual adjustments. Requires the presolved field to be set to true.
     * Allowed Values: Boolean: true, **false**
  
 ```json
