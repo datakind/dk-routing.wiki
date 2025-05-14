@@ -11,6 +11,7 @@
 5. Click the button below, at which point the tool will take some time before the web page is updated with results:
 ![image](https://github.com/user-attachments/assets/34404e07-5d3b-4f7e-920c-2fbea99898e7)
 6. Results will be seen in the web page and can be downloaded:
+![image](https://github.com/user-attachments/assets/28a952b8-2147-4673-ab59-1ad434cef6d9)
 
 
 ### Adjusting the routes
