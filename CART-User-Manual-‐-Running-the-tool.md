@@ -13,10 +13,37 @@
 6. Results will be seen in the web page and can be downloaded:
 
 
-### Updating the routes
+### Adjusting the routes
 
-If you notice the solution could be improved with some manual adjustments (e.g. reordering some stops or moving some stops from one route to another), you can use this section:
+If you notice the solution could be improved with some manual adjustments (e.g. reordering some stops or moving some stops from one route to another), you can use this section, which allows you to make changes via the map. Once you're done, click the button to submit your adjustments and calculate a final solution to get new solution files matching your adjustments:
+![image](https://github.com/user-attachments/assets/e444eb2c-fb81-4782-a6a3-67d558d89f70)
 
+#### Reordering locations
+
+This allows you to click a sequence of locations and reorder them according to the order in which you clicked them. Therefore, if you click on 12 then 8 then 13 in red:
+![image](https://github.com/user-attachments/assets/a5ce6e4c-7b01-4ef7-97fb-13994044f713)
+Then select the red route on the right:
+![image](https://github.com/user-attachments/assets/a3fd9640-7940-4e23-91df-88a748af32cb)
+Then click on the button just below, you'll see the change on the map (11 then 12 then 13 in the order clicked):
+![image](https://github.com/user-attachments/assets/ead2a5f1-5b5f-49ef-932d-87bc37c9fc1c)
+
+#### Switching locations between routes
+
+If you'd like to change the route it's assigned to, you can start by clicking a location of the desired route, such as blue 5:
+![image](https://github.com/user-attachments/assets/6103483b-65ed-4ac6-8bc5-616c61012c63)
+Then click the locations you'd like to have as part of the blue route (such as red 13, and you can add as many as you'd like):
+![image](https://github.com/user-attachments/assets/a29bf69a-d8a4-408e-9095-3b5df7ba22bb)
+Then you can select the blue route on the right and click the Reorder button. You'll see that the current load on the route increased:
+![image](https://github.com/user-attachments/assets/1e352af8-7b73-4b7b-a948-6bd0fb2b8649)
+The blue route has a load of 23 instead of 20, and the red route went down to 47 from 50.
+
+#### Making a location the first location in a route
+Given how the GUI uses the first location clicked to be the starting point of further locations, a special case happens if you select one location by and assign it to either its own route or a different route:
+![image](https://github.com/user-attachments/assets/cd4484f1-d32b-4dd4-a8af-f6cd35b4bd0e)
+Selecting that lime location (2) and assigning it to the lime route will make that location the first one in that route, reordering every other locations in the lime route:
+![image](https://github.com/user-attachments/assets/a6a2f3e0-2beb-48d6-9755-ab2bff5e9d57)
+to:
+![image](https://github.com/user-attachments/assets/7bea8b26-28bd-4a43-805f-dde3e6f4af41)
 
 
 ### Retrieving a session
